@@ -1,26 +1,116 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* React integration and accessibility. Core reference geometry is in reference.css. */
+.desktop-navigation,
+.desktop-contact {
+  display: contents;
 }
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.header__logo-img,
+.footer__logo-img,
+.clients__item-logo {
+  height: auto;
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.header__lang-dropdown {
+  transition: transform 1s cubic-bezier(0.76, 0, 0.24, 1);
+}
+.header__lang-dropdown.open {
+  transform: translateX(0);
+}
+.header__hamburger {
+  transition: transform 1.5s cubic-bezier(0.76, 0, 0.24, 1);
+}
+.header__hamburger.active {
+  transform: translateX(0);
+}
+.text-hover__elem {
+  transition: transform 0.35s ease;
+}
+.text-hover:hover .text-hover__elem-1 {
+  transform: translateY(-120%);
+}
+.text-hover:hover .text-hover__elem-2 {
+  transform: translateY(-100%);
+}
+.has-split-hover:hover .text-hover__elem {
+  transform: none;
+}
+.mobile-credit {
+  display: none;
+}
+.contact-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  overflow-y: auto;
+  color: #1f1f61;
+}
+.contact-dialog[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact-dialog::backdrop {
+  background: rgba(24, 24, 27, 0.8);
+}
+.contact-dialog .modal {
+  position: relative;
+  flex-shrink: 0;
+  margin: 40rem;
+}
+.contact-dialog .is-close-button {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+}
+.contact-dialog .is-close-button:before {
+  display: block;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #8989d0;
+  outline-offset: 4px;
+}
+@media (max-width: 1024px) {
+  .desktop-navigation,
+  .desktop-contact,
+  .desktop-credit {
+    display: none;
+  }
+  .mobile-credit {
+    display: block;
+  }
+  .text-hover:hover .text-hover__elem-1 {
+    transform: none;
+  }
+  .contact-dialog .modal {
+    width: calc(100% - 40rem);
+    margin: 75rem 20rem 0;
+    padding: 40rem 20rem 20rem;
+  }
+  .contact-dialog .is-close-button {
+    top: auto;
+    right: 50%;
+    bottom: calc(100% + 10rem);
+    transform: translateX(50%);
+    width: 65rem;
+    height: 65rem;
   }
 }
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (prefers-reduced-motion: reduce) {
+  .ticker {
+    animation: none;
+  }
+  *,
+  *:before,
+  *:after {
+    transition-duration: 0.01ms !important;
+  }
 }

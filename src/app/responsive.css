@@ -1,0 +1,423 @@
+/* Size by available space, including short landscape windows and zoomed pages. */
+.hero__video-cover {
+  background-image: url("/assets/video/ocean-freight.jpg");
+}
+.footer__video-wrapper {
+  background-image: url("/assets/video/ocean-supply.jpg");
+}
+.hero__video,
+.footer__video {
+  display: block;
+}
+.hero__video-cover:after,
+.footer__video-wrapper:after {
+  display: block;
+}
+.journey-progress {
+  transition: none;
+}
+.journey-layout > *,
+.about-editorial-grid > *,
+.resin-grades > *,
+.resin-faq > *,
+.contact__container-inner > *,
+.grade-grid > * {
+  min-width: 0;
+}
+.contact__text,
+.about-story p,
+.faq-list p,
+.grade-draft-note {
+  overflow-wrap: anywhere;
+}
+.hero {
+  height: 100svh;
+  min-height: 600px;
+}
+.hero-slider {
+  flex-shrink: 0;
+}
+.hero__container-inner {
+  gap: 30px;
+}
+.hero__title {
+  min-width: 0;
+}
+.journey-tabs button,
+.route-actions button,
+.editorial-link {
+  min-height: 44px;
+}
+.contact__form-input.input__field,
+.modal__form-input.input__field {
+  font-size: 16px;
+}
+.contact__form-item.input.focus .input__caption,
+.modal__form-item.input.focus .input__caption {
+  font-size: 12px;
+  line-height: 1.5;
+  transform: none;
+}
+.contact-dialog[open] {
+  align-items: flex-start;
+  overscroll-behavior: contain;
+}
+.contact-dialog .modal {
+  margin: 88px 0 30px;
+}
+.contact-dialog .modal .is-close-button {
+  top: -64px;
+  right: 0;
+  bottom: auto;
+  width: 52px;
+  height: 52px;
+  transform: none;
+}
+.footer__menu-col {
+  min-width: 0;
+}
+.footer__menu {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: min(76%, 1100px);
+  gap: clamp(18px, 3vw, 60px);
+}
+.footer__menu-item,
+.footer__menu-heading {
+  overflow-wrap: anywhere;
+}
+.footer__menu-item .text-hover__elem,
+.footer__menu-heading .text-hover__elem {
+  white-space: normal;
+}
+.footer__menu-item {
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+}
+.footer__menu-heading,
+.footer__link {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+@media (max-width: 1024px) {
+  .header__container {
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+  .header__hamburger {
+    height: 100dvh;
+    padding: 108px max(20px, env(safe-area-inset-right))
+      max(20px, env(safe-area-inset-bottom));
+    background: #263f42;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    justify-content: center;
+    gap: 24px;
+  }
+  .header__hamburger .header__menu {
+    position: static;
+    flex: none;
+    gap: 12px;
+    font-size: clamp(30px, 5vw, 46px);
+  }
+  .header__hamburger .header__menu-item {
+    color: #f8f9f5;
+    min-height: 44px;
+  }
+  .header__hamburger .header__btn {
+    flex: none;
+    min-height: 52px;
+    max-width: 480px;
+    width: 100%;
+    align-self: center;
+    font-size: 24px;
+  }
+  .hero {
+    padding-top: 110px;
+    min-height: 580px;
+  }
+  .hero__container {
+    padding-bottom: 32px;
+  }
+  .hero__container-inner {
+    gap: 24px;
+  }
+  .hero__head {
+    margin-bottom: 32px;
+  }
+  .hero__title {
+    font-size: clamp(40px, 6.5vw, 76px);
+    margin: 0;
+  }
+  .hero__btn {
+    height: 56px;
+    font-size: 22px;
+  }
+  .journey-open .journey-visual {
+    height: auto;
+    aspect-ratio: 1.25;
+    padding-bottom: 52px;
+    max-height: 600px;
+  }
+  .journey-open .freight-scene {
+    min-height: 0;
+  }
+  .route-actions {
+    font-size: 11px;
+  }
+  .footer__menu {
+    gap: 24px;
+  }
+}
+@media (max-width: 600px) {
+  .hero {
+    min-height: 560px;
+  }
+  .about-statement h2 {
+    font-size: clamp(40px, 10.2vw, 62px);
+  }
+  .journey-open .journey-heading h2 {
+    font-size: clamp(44px, 12.8vw, 60px);
+  }
+  .resin-grades h2,
+  .resin-faq h2 {
+    font-size: clamp(44px, 12vw, 60px);
+  }
+  .contact__title {
+    font-size: clamp(44px, 12vw, 58px);
+  }
+  .experience-number {
+    font-size: clamp(85px, 25vw, 130px);
+  }
+  .about-editorial-grid {
+    gap: 20px;
+  }
+  .grade-grid small {
+    font-size: 11px;
+  }
+  .grade-grid a {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .journey-open .journey-visual {
+    min-height: 295px;
+  }
+  .route-actions {
+    gap: 8px;
+  }
+  .route-actions > span {
+    max-width: 130px;
+  }
+  .route-actions button {
+    padding: 10px 13px;
+  }
+  .contact__container {
+    padding: 30px 18px;
+  }
+  .contact-dialog .modal {
+    margin: 84px 0 24px;
+  }
+  .contact-dialog .modal .is-close-button {
+    top: -64px;
+    right: 0;
+    bottom: auto;
+    transform: none;
+  }
+  .modal__title {
+    font-size: clamp(36px, 10vw, 44px);
+  }
+  .footer__title {
+    font-size: clamp(42px, 11.5vw, 70px);
+    overflow-wrap: anywhere;
+  }
+  .footer__top {
+    flex-direction: column;
+    gap: 32px;
+  }
+  .footer__menu {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 28px 18px;
+  }
+  .footer__menu-heading {
+    font-size: 25px;
+  }
+  .footer__menu-item {
+    font-size: 12px;
+  }
+  .footer__bottom-wrapper {
+    width: 100%;
+    gap: 8px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer__bottom-container {
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+}
+@media (max-height: 699px) {
+  .journey-open.cargo-journey {
+    height: auto;
+    min-height: 0;
+  }
+  .journey-copy-column {
+    padding-top: 25px;
+    padding-bottom: 25px;
+  }
+  .restored-service-stack {
+    display: none;
+  }
+  .mobile-service-explorer {
+    display: block;
+  }
+}
+@media (max-width: 1024px) and (max-height: 550px) {
+  .header__hamburger {
+    justify-content: flex-start;
+    padding-top: 96px;
+    gap: 18px;
+  }
+  .header__hamburger .header__menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 40px;
+    font-size: 30px;
+    text-align: center;
+  }
+  .header__hamburger .header__btn {
+    height: 52px;
+  }
+}
+@media (min-width: 1025px) and (max-height: 699px) {
+  .journey-open.cargo-journey {
+    padding-top: 90px;
+  }
+  .journey-open .journey-visual {
+    height: 510px;
+  }
+}
+@media (min-width: 2200px) {
+  .journey-open .journey-heading h2 {
+    font-size: clamp(106px, 4.7vw, 180px);
+  }
+  .journey-open .journey-controls {
+    max-width: clamp(560px, 22vw, 840px);
+    gap: 36px;
+  }
+  .journey-open #journey-panel {
+    min-height: 240px;
+  }
+  .journey-open #journey-panel h3 {
+    font-size: clamp(42px, 1.7vw, 65px);
+  }
+  .journey-open #journey-panel p {
+    font-size: clamp(18px, 0.7vw, 26px);
+    max-width: 100%;
+  }
+  .journey-open .journey-tabs button {
+    font-size: 20px;
+    min-height: 60px;
+  }
+  .journey-step-number {
+    font-size: 90px;
+  }
+  .journey-open .journey-hint,
+  .route-actions {
+    font-size: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .journey-open.cargo-journey {
+    height: auto;
+    min-height: 0;
+  }
+}
+
+/* Keep the current chapter and route together during touch-scroll pinning.
+   svh avoids jumping when the mobile browser's address bar retracts. */
+.header__container.journey-pinned:not(:focus-within) {
+  transform: translateY(-120%);
+}
+@media (prefers-reduced-motion: no-preference) and (max-width: 1024px),
+       (prefers-reduced-motion: no-preference) and (max-height: 699px) {
+  .journey-open.cargo-journey {
+    height: 100svh;
+    min-height: 0;
+    padding: max(16px, env(safe-area-inset-top)) 20px max(12px, env(safe-area-inset-bottom));
+  }
+  .journey-open .journey-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+  .journey-open .journey-copy-column {
+    flex: none;
+    padding: 0;
+  }
+  .journey-open .journey-heading {
+    margin-bottom: 10px;
+  }
+  .journey-open .journey-heading h2 {
+    font-size: clamp(32px, 5.2svh, 52px);
+  }
+  .journey-open .journey-controls {
+    max-width: none;
+    gap: 10px;
+  }
+  .journey-open .journey-tabs button {
+    font-size: 12px;
+  }
+  .journey-open #journey-panel {
+    min-height: 152px;
+  }
+  .journey-open .journey-step-number {
+    font-size: 26px;
+    margin-bottom: 6px;
+  }
+  .journey-open #journey-panel h3 {
+    font-size: 25px;
+    margin-bottom: 8px;
+  }
+  .journey-open #journey-panel p {
+    font-size: 12px;
+    line-height: 1.55;
+    max-width: 560px;
+  }
+  .journey-open .journey-hint {
+    display: none;
+  }
+  .journey-open .journey-visual {
+    flex: 1;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: auto;
+    padding-bottom: 48px;
+    margin: 0;
+  }
+  .journey-open .route-actions {
+    font-size: 11px;
+  }
+  .journey-open .journey-bottom {
+    margin-top: 10px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (min-aspect-ratio: 6/5) and (max-height: 699px) {
+  .journey-open .journey-layout {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    gap: 0;
+    align-items: center;
+  }
+  .journey-open .journey-copy-column {
+    padding-right: 24px;
+  }
+  .journey-open .journey-visual {
+    height: 100%;
+  }
+}
